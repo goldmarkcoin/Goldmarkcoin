@@ -1,0 +1,1 @@
+goldmarkcoin project
